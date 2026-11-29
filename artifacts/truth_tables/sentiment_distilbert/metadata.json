@@ -1,0 +1,733 @@
+{
+  "task": "sentiment_distilbert",
+  "display_name": "Sentiment (DistilBERT)",
+  "modality": "Text",
+  "model_name": "DistilBERT",
+  "elements_desc": "16 review words",
+  "primary_output": "prob",
+  "bit_order": "lsb_first",
+  "seed": 42,
+  "n_instances": 20,
+  "instances": [
+    {
+      "idx": 0,
+      "name": "sentiment_distilbert_000",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:24",
+        "true_label": 1,
+        "text": "this is a fascinating film because there is no clear-cut hero and no all-out villain .",
+        "words": [
+          "this",
+          "is",
+          "a",
+          "fascinating",
+          "film",
+          "because",
+          "there",
+          "is",
+          "no",
+          "clear-cut",
+          "hero",
+          "and",
+          "no",
+          "all-out",
+          "villain",
+          "."
+        ]
+      },
+      "elapsed_s": 48.06,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.9996646642684937,
+      "mean": 0.6325157880783081,
+      "std": 0.4506044089794159
+    },
+    {
+      "idx": 1,
+      "name": "sentiment_distilbert_001",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:542",
+        "true_label": 0,
+        "text": "a reworking of die hard and cliffhanger but it's nowhere near as exciting as either .",
+        "words": [
+          "a",
+          "reworking",
+          "of",
+          "die",
+          "hard",
+          "and",
+          "cliffhanger",
+          "but",
+          "it's",
+          "nowhere",
+          "near",
+          "as",
+          "exciting",
+          "as",
+          "either",
+          "."
+        ]
+      },
+      "elapsed_s": 55.74,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.00024109506921377033,
+      "mean": 0.17005020380020142,
+      "std": 0.33531102538108826
+    },
+    {
+      "idx": 2,
+      "name": "sentiment_distilbert_002",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:25",
+        "true_label": 1,
+        "text": "a dreadful day in irish history is given passionate , if somewhat flawed , treatment .",
+        "words": [
+          "a",
+          "dreadful",
+          "day",
+          "in",
+          "irish",
+          "history",
+          "is",
+          "given",
+          "passionate",
+          ",",
+          "if",
+          "somewhat",
+          "flawed",
+          ",",
+          "treatment",
+          "."
+        ]
+      },
+      "elapsed_s": 43.43,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.9979532361030579,
+      "mean": 0.47459518909454346,
+      "std": 0.4492819309234619
+    },
+    {
+      "idx": 3,
+      "name": "sentiment_distilbert_003",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:558",
+        "true_label": 0,
+        "text": "if the full monty was a freshman fluke , lucky break is [cattaneo] sophomore slump .",
+        "words": [
+          "if",
+          "the",
+          "full",
+          "monty",
+          "was",
+          "a",
+          "freshman",
+          "fluke",
+          ",",
+          "lucky",
+          "break",
+          "is",
+          "[cattaneo]",
+          "sophomore",
+          "slump",
+          "."
+        ]
+      },
+      "elapsed_s": 51.02,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.0002058244135696441,
+      "mean": 0.08971186727285385,
+      "std": 0.20954981446266174
+    },
+    {
+      "idx": 4,
+      "name": "sentiment_distilbert_004",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:37",
+        "true_label": 1,
+        "text": "one of the best looking and stylish animated movies in quite a while . . .",
+        "words": [
+          "one",
+          "of",
+          "the",
+          "best",
+          "looking",
+          "and",
+          "stylish",
+          "animated",
+          "movies",
+          "in",
+          "quite",
+          "a",
+          "while",
+          ".",
+          ".",
+          "."
+        ]
+      },
+      "elapsed_s": 48.4,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.9998761415481567,
+      "mean": 0.8602501749992371,
+      "std": 0.2985048294067383
+    },
+    {
+      "idx": 5,
+      "name": "sentiment_distilbert_005",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:575",
+        "true_label": 0,
+        "text": "no such thing breaks no new ground and treads old turf like a hippopotamus ballerina .",
+        "words": [
+          "no",
+          "such",
+          "thing",
+          "breaks",
+          "no",
+          "new",
+          "ground",
+          "and",
+          "treads",
+          "old",
+          "turf",
+          "like",
+          "a",
+          "hippopotamus",
+          "ballerina",
+          "."
+        ]
+      },
+      "elapsed_s": 51.03,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.0011995489476248622,
+      "mean": 0.03940921276807785,
+      "std": 0.12998314201831818
+    },
+    {
+      "idx": 6,
+      "name": "sentiment_distilbert_006",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:48",
+        "true_label": 1,
+        "text": "the film truly does rescue [the funk brothers] from motown's shadows . it's about time .",
+        "words": [
+          "the",
+          "film",
+          "truly",
+          "does",
+          "rescue",
+          "[the",
+          "funk",
+          "brothers]",
+          "from",
+          "motown's",
+          "shadows",
+          ".",
+          "it's",
+          "about",
+          "time",
+          "."
+        ]
+      },
+      "elapsed_s": 53.18,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.9996273517608643,
+      "mean": 0.9307392835617065,
+      "std": 0.173566997051239
+    },
+    {
+      "idx": 7,
+      "name": "sentiment_distilbert_007",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:578",
+        "true_label": 0,
+        "text": "bang ! zoom ! it's actually pretty funny , but in all the wrong places .",
+        "words": [
+          "bang",
+          "!",
+          "zoom",
+          "!",
+          "it's",
+          "actually",
+          "pretty",
+          "funny",
+          ",",
+          "but",
+          "in",
+          "all",
+          "the",
+          "wrong",
+          "places",
+          "."
+        ]
+      },
+      "elapsed_s": 48.55,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.006589771714061499,
+      "mean": 0.4776095747947693,
+      "std": 0.4485199749469757
+    },
+    {
+      "idx": 8,
+      "name": "sentiment_distilbert_008",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:70",
+        "true_label": 1,
+        "text": "a tightly directed , highly professional film that's old-fashioned in all the best possible ways .",
+        "words": [
+          "a",
+          "tightly",
+          "directed",
+          ",",
+          "highly",
+          "professional",
+          "film",
+          "that's",
+          "old-fashioned",
+          "in",
+          "all",
+          "the",
+          "best",
+          "possible",
+          "ways",
+          "."
+        ]
+      },
+      "elapsed_s": 53.32,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.9998286962509155,
+      "mean": 0.9788641929626465,
+      "std": 0.09531893581151962
+    },
+    {
+      "idx": 9,
+      "name": "sentiment_distilbert_009",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:588",
+        "true_label": 0,
+        "text": "a depressingly retrograde , 'post-feminist' romantic comedy that takes an astonishingly condescending attitude toward women .",
+        "words": [
+          "a",
+          "depressingly",
+          "retrograde",
+          ",",
+          "'post-feminist'",
+          "romantic",
+          "comedy",
+          "that",
+          "takes",
+          "an",
+          "astonishingly",
+          "condescending",
+          "attitude",
+          "toward",
+          "women",
+          "."
+        ]
+      },
+      "elapsed_s": 63.72,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.00019260287808720022,
+      "mean": 0.14382578432559967,
+      "std": 0.32324451208114624
+    },
+    {
+      "idx": 10,
+      "name": "sentiment_distilbert_010",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:106",
+        "true_label": 1,
+        "text": "one of the most exciting action films to come out of china in recent years .",
+        "words": [
+          "one",
+          "of",
+          "the",
+          "most",
+          "exciting",
+          "action",
+          "films",
+          "to",
+          "come",
+          "out",
+          "of",
+          "china",
+          "in",
+          "recent",
+          "years",
+          "."
+        ]
+      },
+      "elapsed_s": 43.55,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.9998741745948792,
+      "mean": 0.9287502765655518,
+      "std": 0.19993002712726593
+    },
+    {
+      "idx": 11,
+      "name": "sentiment_distilbert_011",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:631",
+        "true_label": 0,
+        "text": "perhaps even the slc high command found writer-director mitch davis's wall of kitsch hard going .",
+        "words": [
+          "perhaps",
+          "even",
+          "the",
+          "slc",
+          "high",
+          "command",
+          "found",
+          "writer-director",
+          "mitch",
+          "davis's",
+          "wall",
+          "of",
+          "kitsch",
+          "hard",
+          "going",
+          "."
+        ]
+      },
+      "elapsed_s": 54.28,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.0005102608120068908,
+      "mean": 0.11584565043449402,
+      "std": 0.23290063440799713
+    },
+    {
+      "idx": 12,
+      "name": "sentiment_distilbert_012",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:108",
+        "true_label": 1,
+        "text": "my little eye is the best little \" horror \" movie i've seen in years .",
+        "words": [
+          "my",
+          "little",
+          "eye",
+          "is",
+          "the",
+          "best",
+          "little",
+          "\"",
+          "horror",
+          "\"",
+          "movie",
+          "i've",
+          "seen",
+          "in",
+          "years",
+          "."
+        ]
+      },
+      "elapsed_s": 45.84,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.9998522996902466,
+      "mean": 0.7865083813667297,
+      "std": 0.33227798342704773
+    },
+    {
+      "idx": 13,
+      "name": "sentiment_distilbert_013",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:634",
+        "true_label": 0,
+        "text": "the romance between the leads isn't as compelling or as believable as it should be .",
+        "words": [
+          "the",
+          "romance",
+          "between",
+          "the",
+          "leads",
+          "isn't",
+          "as",
+          "compelling",
+          "or",
+          "as",
+          "believable",
+          "as",
+          "it",
+          "should",
+          "be",
+          "."
+        ]
+      },
+      "elapsed_s": 50.82,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.00022604932019021362,
+      "mean": 0.4268452525138855,
+      "std": 0.4679717421531677
+    },
+    {
+      "idx": 14,
+      "name": "sentiment_distilbert_014",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:138",
+        "true_label": 1,
+        "text": "ludicrous , but director carl franklin adds enough flourishes and freak-outs to make it entertaining .",
+        "words": [
+          "ludicrous",
+          ",",
+          "but",
+          "director",
+          "carl",
+          "franklin",
+          "adds",
+          "enough",
+          "flourishes",
+          "and",
+          "freak-outs",
+          "to",
+          "make",
+          "it",
+          "entertaining",
+          "."
+        ]
+      },
+      "elapsed_s": 53.16,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.9994428753852844,
+      "mean": 0.8107514977455139,
+      "std": 0.34905463457107544
+    },
+    {
+      "idx": 15,
+      "name": "sentiment_distilbert_015",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:751",
+        "true_label": 0,
+        "text": "the film's trailer also looked like crap , so crap is what i was expecting .",
+        "words": [
+          "the",
+          "film's",
+          "trailer",
+          "also",
+          "looked",
+          "like",
+          "crap",
+          ",",
+          "so",
+          "crap",
+          "is",
+          "what",
+          "i",
+          "was",
+          "expecting",
+          "."
+        ]
+      },
+      "elapsed_s": 48.45,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.0001903594093164429,
+      "mean": 0.03369776904582977,
+      "std": 0.11495175212621689
+    },
+    {
+      "idx": 16,
+      "name": "sentiment_distilbert_016",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:174",
+        "true_label": 1,
+        "text": "for those who like quirky , slightly strange french films , this is a must !",
+        "words": [
+          "for",
+          "those",
+          "who",
+          "like",
+          "quirky",
+          ",",
+          "slightly",
+          "strange",
+          "french",
+          "films",
+          ",",
+          "this",
+          "is",
+          "a",
+          "must",
+          "!"
+        ]
+      },
+      "elapsed_s": 46.25,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.9998562932014465,
+      "mean": 0.955036997795105,
+      "std": 0.1436733603477478
+    },
+    {
+      "idx": 17,
+      "name": "sentiment_distilbert_017",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:765",
+        "true_label": 0,
+        "text": "the movie is too amateurishly square to make the most of its own ironic implications .",
+        "words": [
+          "the",
+          "movie",
+          "is",
+          "too",
+          "amateurishly",
+          "square",
+          "to",
+          "make",
+          "the",
+          "most",
+          "of",
+          "its",
+          "own",
+          "ironic",
+          "implications",
+          "."
+        ]
+      },
+      "elapsed_s": 46.22,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.00019910394621547312,
+      "mean": 0.10693011432886124,
+      "std": 0.2552591562271118
+    },
+    {
+      "idx": 18,
+      "name": "sentiment_distilbert_018",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:215",
+        "true_label": 1,
+        "text": "combines a comically dismal social realism with a farcically bawdy fantasy of redemption and regeneration .",
+        "words": [
+          "combines",
+          "a",
+          "comically",
+          "dismal",
+          "social",
+          "realism",
+          "with",
+          "a",
+          "farcically",
+          "bawdy",
+          "fantasy",
+          "of",
+          "redemption",
+          "and",
+          "regeneration",
+          "."
+        ]
+      },
+      "elapsed_s": 58.03,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.9989161491394043,
+      "mean": 0.7963814735412598,
+      "std": 0.34444665908813477
+    },
+    {
+      "idx": 19,
+      "name": "sentiment_distilbert_019",
+      "metadata": {
+        "source": "cornell-movie-review-data/rotten_tomatoes:test:767",
+        "true_label": 0,
+        "text": "there's not one decent performance from the cast and not one clever line of dialogue .",
+        "words": [
+          "there's",
+          "not",
+          "one",
+          "decent",
+          "performance",
+          "from",
+          "the",
+          "cast",
+          "and",
+          "not",
+          "one",
+          "clever",
+          "line",
+          "of",
+          "dialogue",
+          "."
+        ]
+      },
+      "elapsed_s": 48.51,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.44789794087409973,
+      "f1": 0.00021070436923764646,
+      "mean": 0.21318429708480835,
+      "std": 0.382163405418396
+    }
+  ]
+}

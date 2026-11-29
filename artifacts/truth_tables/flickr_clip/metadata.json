@@ -1,0 +1,429 @@
+{
+  "task": "flickr_clip",
+  "display_name": "Flickr30k (CLIP)",
+  "modality": "Multimodal",
+  "model_name": "CLIP ViT-B/32",
+  "elements_desc": "12 patches + 4 caption segs",
+  "primary_output": "score",
+  "bit_order": "lsb_first",
+  "seed": 42,
+  "n_instances": 20,
+  "instances": [
+    {
+      "idx": 0,
+      "name": "flickr_clip_000",
+      "metadata": {
+        "caption": "The man with pierced ears is wearing glasses and an orange hat.",
+        "segments": [
+          "The man with",
+          "pierced ears is",
+          "wearing glasses and",
+          "an orange hat."
+        ]
+      },
+      "f0": 0.21777881681919098,
+      "f1": 0.30022895336151123,
+      "mean": 0.25280094146728516,
+      "std": 0.03945900872349739
+    },
+    {
+      "idx": 1,
+      "name": "flickr_clip_001",
+      "metadata": {
+        "caption": "A black and white dog is running in a grassy garden surrounded by a white fence.",
+        "segments": [
+          "A black and white",
+          "dog is running in",
+          "a grassy garden surrounded",
+          "by a white fence."
+        ]
+      },
+      "elapsed_s": 0.06,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.19822749495506287,
+      "f1": 0.3374735414981842,
+      "mean": 0.25447142124176025,
+      "std": 0.03781842067837715
+    },
+    {
+      "idx": 2,
+      "name": "flickr_clip_002",
+      "metadata": {
+        "caption": "A young female student performing a downward kick to break a board held by her Karate instructor.",
+        "segments": [
+          "A young female student",
+          "performing a downward kick",
+          "to break a board",
+          "held by her Karate instructor."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.21137858927249908,
+      "f1": 0.34246885776519775,
+      "mean": 0.2632661759853363,
+      "std": 0.035949643701314926
+    },
+    {
+      "idx": 3,
+      "name": "flickr_clip_003",
+      "metadata": {
+        "caption": "Five snowmobile riders all wearing helmets and goggles line up in a snowy clearing in a forest in front of their snowmobiles; they are all wearing black snow pants and from left to right they are wearing a black coat, white coat, red coat, blue coat, and black coat.",
+        "segments": [
+          "Five snowmobile riders all wearing helmets and goggles line up in a",
+          "snowy clearing in a forest in front of their snowmobiles; they are",
+          "all wearing black snow pants and from left to right they are",
+          "wearing a black coat, white coat, red coat, blue coat, and black coat."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.20922024548053741,
+      "f1": 0.3500394821166992,
+      "mean": 0.28470200300216675,
+      "std": 0.03248322010040283
+    },
+    {
+      "idx": 4,
+      "name": "flickr_clip_004",
+      "metadata": {
+        "caption": "Two men sitting on the roof of a house while another one stands on a ladder.",
+        "segments": [
+          "Two men sitting on",
+          "the roof of a",
+          "house while another one",
+          "stands on a ladder."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.19732268154621124,
+      "f1": 0.3074180483818054,
+      "mean": 0.24879688024520874,
+      "std": 0.03046601265668869
+    },
+    {
+      "idx": 5,
+      "name": "flickr_clip_005",
+      "metadata": {
+        "caption": "A bride in a light pink dress poses for a picture with male relatives and is being photographed by a man in a cream shirt with white pants.",
+        "segments": [
+          "A bride in a light pink dress",
+          "poses for a picture with male relatives",
+          "and is being photographed by a man",
+          "in a cream shirt with white pants."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.18869498372077942,
+      "f1": 0.33027350902557373,
+      "mean": 0.25038668513298035,
+      "std": 0.031209003180265427
+    },
+    {
+      "idx": 6,
+      "name": "flickr_clip_006",
+      "metadata": {
+        "caption": "A group of 11 people in winter wear such as beanies, skiing jackets, gloves and backpacks are standing in snow paddles outside a house made of ice blocks while a person in front of the door seems to be leading them.",
+        "segments": [
+          "A group of 11 people in winter wear such as",
+          "beanies, skiing jackets, gloves and backpacks are standing in snow",
+          "paddles outside a house made of ice blocks while a",
+          "person in front of the door seems to be leading them."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.21424515545368195,
+      "f1": 0.37917423248291016,
+      "mean": 0.2947988510131836,
+      "std": 0.03938013315200806
+    },
+    {
+      "idx": 7,
+      "name": "flickr_clip_007",
+      "metadata": {
+        "caption": "A baseball player in red leaps into the air to avoid a player in blue, who is shortly behind him as he catches the ball, while other blue team members look on in the background.",
+        "segments": [
+          "A baseball player in red leaps into the",
+          "air to avoid a player in blue, who is",
+          "shortly behind him as he catches the ball, while",
+          "other blue team members look on in the background."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.19093051552772522,
+      "f1": 0.29666173458099365,
+      "mean": 0.25379452109336853,
+      "std": 0.024095483124256134
+    },
+    {
+      "idx": 8,
+      "name": "flickr_clip_008",
+      "metadata": {
+        "caption": "A man wearing a hat and a white shirt is cleaning windows.",
+        "segments": [
+          "A man wearing",
+          "a hat and",
+          "a white shirt",
+          "is cleaning windows."
+        ]
+      },
+      "elapsed_s": 0.06,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.20201121270656586,
+      "f1": 0.26088660955429077,
+      "mean": 0.21303635835647583,
+      "std": 0.022857313975691795
+    },
+    {
+      "idx": 9,
+      "name": "flickr_clip_009",
+      "metadata": {
+        "caption": "A man wearing a reflective vest sits on the sidewalk and holds up pamphlets with bicycles on the cover.",
+        "segments": [
+          "A man wearing a",
+          "reflective vest sits on the",
+          "sidewalk and holds up pamphlets",
+          "with bicycles on the cover."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.22326035797595978,
+      "f1": 0.2938868999481201,
+      "mean": 0.23257401585578918,
+      "std": 0.03088061884045601
+    },
+    {
+      "idx": 10,
+      "name": "flickr_clip_010",
+      "metadata": {
+        "caption": "A mother decides to take her child on a piggyback ride outside their apartment complex.",
+        "segments": [
+          "A mother decides",
+          "to take her child",
+          "on a piggyback ride",
+          "outside their apartment complex."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.21064996719360352,
+      "f1": 0.30220478773117065,
+      "mean": 0.2326347380876541,
+      "std": 0.023722002282738686
+    },
+    {
+      "idx": 11,
+      "name": "flickr_clip_011",
+      "metadata": {
+        "caption": "A male volleyball player in red trunks tries to block the shot of the opposing player during a professional volleyball game.",
+        "segments": [
+          "A male volleyball player in",
+          "red trunks tries to block",
+          "the shot of the opposing",
+          "player during a professional volleyball game."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.20121924579143524,
+      "f1": 0.2664133906364441,
+      "mean": 0.20292574167251587,
+      "std": 0.028756018728017807
+    },
+    {
+      "idx": 12,
+      "name": "flickr_clip_012",
+      "metadata": {
+        "caption": "A woman wearing a pink shirt and red apron stands in her restaurant holding food and surrounded by bagged breads, a microwave and the chalkboard menu up on the wall.",
+        "segments": [
+          "A woman wearing a pink shirt and",
+          "red apron stands in her restaurant holding food",
+          "and surrounded by bagged breads, a microwave",
+          "and the chalkboard menu up on the wall."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.20308691263198853,
+      "f1": 0.3786975145339966,
+      "mean": 0.2806225121021271,
+      "std": 0.046111978590488434
+    },
+    {
+      "idx": 13,
+      "name": "flickr_clip_013",
+      "metadata": {
+        "caption": "An Asian man in spectacles and a t-shirt preparing some food.",
+        "segments": [
+          "An Asian",
+          "man in spectacles",
+          "and a t-shirt",
+          "preparing some food."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.1856623888015747,
+      "f1": 0.2666836678981781,
+      "mean": 0.2323695570230484,
+      "std": 0.017636341974139214
+    },
+    {
+      "idx": 14,
+      "name": "flickr_clip_014",
+      "metadata": {
+        "caption": "Spelunkers pose inside a rock cavern while bathed in sunlight from the surface.",
+        "segments": [
+          "Spelunkers pose inside",
+          "a rock cavern",
+          "while bathed in",
+          "sunlight from the surface."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.20041143894195557,
+      "f1": 0.3181193470954895,
+      "mean": 0.25505709648132324,
+      "std": 0.031073665246367455
+    },
+    {
+      "idx": 15,
+      "name": "flickr_clip_015",
+      "metadata": {
+        "caption": "A girl in a polka dotted blue jean dress walks barefoot on a balance beam.",
+        "segments": [
+          "A girl in",
+          "a polka dotted blue",
+          "jean dress walks barefoot",
+          "on a balance beam."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.20172834396362305,
+      "f1": 0.34093141555786133,
+      "mean": 0.2345443218946457,
+      "std": 0.038156766444444656
+    },
+    {
+      "idx": 16,
+      "name": "flickr_clip_016",
+      "metadata": {
+        "caption": "A couple is sitting on the sand with their feet in the water, and they are shaking hands.",
+        "segments": [
+          "A couple is sitting",
+          "on the sand with their",
+          "feet in the water,",
+          "and they are shaking hands."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.22734490036964417,
+      "f1": 0.2922886312007904,
+      "mean": 0.2557380795478821,
+      "std": 0.026580173522233963
+    },
+    {
+      "idx": 17,
+      "name": "flickr_clip_017",
+      "metadata": {
+        "caption": "A woman standing with 3 other people in a store with two tables, some shelves with coffee and tea for sale, and a refrigerated drink case.",
+        "segments": [
+          "A woman standing with 3 other",
+          "people in a store with two tables,",
+          "some shelves with coffee and tea",
+          "for sale, and a refrigerated drink case."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.19867126643657684,
+      "f1": 0.2731422483921051,
+      "mean": 0.23490232229232788,
+      "std": 0.03080836683511734
+    },
+    {
+      "idx": 18,
+      "name": "flickr_clip_018",
+      "metadata": {
+        "caption": "The person has a striped shirt on and is holding on to a rope on a mountain.",
+        "segments": [
+          "The person has a",
+          "striped shirt on and",
+          "is holding on to",
+          "a rope on a mountain."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.20257526636123657,
+      "f1": 0.27975577116012573,
+      "mean": 0.22567445039749146,
+      "std": 0.03016611747443676
+    },
+    {
+      "idx": 19,
+      "name": "flickr_clip_019",
+      "metadata": {
+        "caption": "Two young attractive women in front of a store drop coins for street performers.",
+        "segments": [
+          "Two young attractive",
+          "women in front of",
+          "a store drop",
+          "coins for street performers."
+        ]
+      },
+      "elapsed_s": 0.05,
+      "outputs": [
+        "score"
+      ],
+      "f0": 0.2110062837600708,
+      "f1": 0.2516045570373535,
+      "mean": 0.22869592905044556,
+      "std": 0.02317734993994236
+    }
+  ]
+}

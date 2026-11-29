@@ -1,0 +1,348 @@
+{
+  "task": "mnist_cnn",
+  "display_name": "MNIST (CNN)",
+  "modality": "Image",
+  "model_name": "CNN",
+  "elements_desc": "4x4 patches (7x7 px)",
+  "primary_output": "prob",
+  "bit_order": "lsb_first",
+  "seed": 42,
+  "n_instances": 20,
+  "instances": [
+    {
+      "idx": 0,
+      "name": "mnist_cnn_000",
+      "metadata": {
+        "test_index": 3,
+        "true_class": 0
+      },
+      "f0": 0.09394025057554245,
+      "f1": 0.9999997615814209,
+      "mean": 0.5171117782592773,
+      "std": 0.44284066557884216
+    },
+    {
+      "idx": 1,
+      "name": "mnist_cnn_001",
+      "metadata": {
+        "test_index": 2,
+        "true_class": 1
+      },
+      "elapsed_s": 2.29,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.12813088297843933,
+      "f1": 0.9999927878379822,
+      "mean": 0.7107465267181396,
+      "std": 0.33738404512405396
+    },
+    {
+      "idx": 2,
+      "name": "mnist_cnn_002",
+      "metadata": {
+        "test_index": 1,
+        "true_class": 2
+      },
+      "elapsed_s": 2.11,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.09173993021249771,
+      "f1": 1.0,
+      "mean": 0.8538690209388733,
+      "std": 0.29575252532958984
+    },
+    {
+      "idx": 3,
+      "name": "mnist_cnn_003",
+      "metadata": {
+        "test_index": 18,
+        "true_class": 3
+      },
+      "elapsed_s": 1.97,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.1011684238910675,
+      "f1": 0.9805653095245361,
+      "mean": 0.43637752532958984,
+      "std": 0.4282782971858978
+    },
+    {
+      "idx": 4,
+      "name": "mnist_cnn_004",
+      "metadata": {
+        "test_index": 4,
+        "true_class": 4
+      },
+      "elapsed_s": 1.96,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.09220565855503082,
+      "f1": 0.9999999403953552,
+      "mean": 0.6556711792945862,
+      "std": 0.40195828676223755
+    },
+    {
+      "idx": 5,
+      "name": "mnist_cnn_005",
+      "metadata": {
+        "test_index": 8,
+        "true_class": 5
+      },
+      "elapsed_s": 1.99,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.09574326872825623,
+      "f1": 0.6662463545799255,
+      "mean": 0.837775707244873,
+      "std": 0.2939510643482208
+    },
+    {
+      "idx": 6,
+      "name": "mnist_cnn_006",
+      "metadata": {
+        "test_index": 11,
+        "true_class": 6
+      },
+      "elapsed_s": 1.96,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.10052406787872314,
+      "f1": 1.0,
+      "mean": 0.586951732635498,
+      "std": 0.42476242780685425
+    },
+    {
+      "idx": 7,
+      "name": "mnist_cnn_007",
+      "metadata": {
+        "test_index": 0,
+        "true_class": 7
+      },
+      "elapsed_s": 1.95,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.09401213377714157,
+      "f1": 0.9999998211860657,
+      "mean": 0.8100250959396362,
+      "std": 0.32457253336906433
+    },
+    {
+      "idx": 8,
+      "name": "mnist_cnn_008",
+      "metadata": {
+        "test_index": 61,
+        "true_class": 8
+      },
+      "elapsed_s": 2.04,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.10820819437503815,
+      "f1": 1.0,
+      "mean": 0.547418475151062,
+      "std": 0.42871329188346863
+    },
+    {
+      "idx": 9,
+      "name": "mnist_cnn_009",
+      "metadata": {
+        "test_index": 7,
+        "true_class": 9
+      },
+      "elapsed_s": 1.97,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.0943271815776825,
+      "f1": 0.9999960660934448,
+      "mean": 0.431557297706604,
+      "std": 0.40478456020355225
+    },
+    {
+      "idx": 10,
+      "name": "mnist_cnn_010",
+      "metadata": {
+        "test_index": 10,
+        "true_class": 0
+      },
+      "elapsed_s": 1.95,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.09394025057554245,
+      "f1": 1.0,
+      "mean": 0.47138452529907227,
+      "std": 0.4384167194366455
+    },
+    {
+      "idx": 11,
+      "name": "mnist_cnn_011",
+      "metadata": {
+        "test_index": 5,
+        "true_class": 1
+      },
+      "elapsed_s": 1.96,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.12813088297843933,
+      "f1": 0.9999975562095642,
+      "mean": 0.6498674154281616,
+      "std": 0.37645435333251953
+    },
+    {
+      "idx": 12,
+      "name": "mnist_cnn_012",
+      "metadata": {
+        "test_index": 35,
+        "true_class": 2
+      },
+      "elapsed_s": 1.98,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.09173993021249771,
+      "f1": 1.0,
+      "mean": 0.7283675074577332,
+      "std": 0.3940509855747223
+    },
+    {
+      "idx": 13,
+      "name": "mnist_cnn_013",
+      "metadata": {
+        "test_index": 30,
+        "true_class": 3
+      },
+      "elapsed_s": 1.96,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.1011684238910675,
+      "f1": 1.0,
+      "mean": 0.9126119613647461,
+      "std": 0.19374480843544006
+    },
+    {
+      "idx": 14,
+      "name": "mnist_cnn_014",
+      "metadata": {
+        "test_index": 6,
+        "true_class": 4
+      },
+      "elapsed_s": 2.02,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.09220565855503082,
+      "f1": 0.9997748732566833,
+      "mean": 0.5737577676773071,
+      "std": 0.41726136207580566
+    },
+    {
+      "idx": 15,
+      "name": "mnist_cnn_015",
+      "metadata": {
+        "test_index": 15,
+        "true_class": 5
+      },
+      "elapsed_s": 1.98,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.09574326872825623,
+      "f1": 0.9998387694358826,
+      "mean": 0.5232346057891846,
+      "std": 0.43578246235847473
+    },
+    {
+      "idx": 16,
+      "name": "mnist_cnn_016",
+      "metadata": {
+        "test_index": 21,
+        "true_class": 6
+      },
+      "elapsed_s": 1.96,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.10052406787872314,
+      "f1": 0.9999997615814209,
+      "mean": 0.5220736265182495,
+      "std": 0.460300087928772
+    },
+    {
+      "idx": 17,
+      "name": "mnist_cnn_017",
+      "metadata": {
+        "test_index": 17,
+        "true_class": 7
+      },
+      "elapsed_s": 1.95,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.09401213377714157,
+      "f1": 0.999999463558197,
+      "mean": 0.854089617729187,
+      "std": 0.298239141702652
+    },
+    {
+      "idx": 18,
+      "name": "mnist_cnn_018",
+      "metadata": {
+        "test_index": 84,
+        "true_class": 8
+      },
+      "elapsed_s": 1.98,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.10820819437503815,
+      "f1": 1.0,
+      "mean": 0.4339640140533447,
+      "std": 0.45011377334594727
+    },
+    {
+      "idx": 19,
+      "name": "mnist_cnn_019",
+      "metadata": {
+        "test_index": 9,
+        "true_class": 9
+      },
+      "elapsed_s": 2.05,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.0943271815776825,
+      "f1": 0.9999575018882751,
+      "mean": 0.4597025513648987,
+      "std": 0.39695510268211365
+    }
+  ]
+}

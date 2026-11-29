@@ -1,0 +1,368 @@
+{
+  "task": "cifar10_resnet20",
+  "display_name": "CIFAR-10 (ResNet-20)",
+  "modality": "Image",
+  "model_name": "ResNet-20",
+  "elements_desc": "4x4 patches (8x8 px)",
+  "primary_output": "prob",
+  "bit_order": "lsb_first",
+  "seed": 42,
+  "n_instances": 20,
+  "instances": [
+    {
+      "idx": 0,
+      "name": "cifar10_resnet20_000",
+      "metadata": {
+        "test_index": 3,
+        "true_class": 0,
+        "masking": "dataset_mean"
+      },
+      "f0": 0.3004128634929657,
+      "f1": 0.5627032518386841,
+      "mean": 0.3422408699989319,
+      "std": 0.37773123383522034
+    },
+    {
+      "idx": 1,
+      "name": "cifar10_resnet20_001",
+      "metadata": {
+        "test_index": 6,
+        "true_class": 1,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.47,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.006357841659337282,
+      "f1": 0.9744629263877869,
+      "mean": 0.18684077262878418,
+      "std": 0.307602196931839
+    },
+    {
+      "idx": 2,
+      "name": "cifar10_resnet20_002",
+      "metadata": {
+        "test_index": 25,
+        "true_class": 2,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.44,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.0040571074932813644,
+      "f1": 0.7750178575515747,
+      "mean": 0.18734626471996307,
+      "std": 0.28433921933174133
+    },
+    {
+      "idx": 3,
+      "name": "cifar10_resnet20_003",
+      "metadata": {
+        "test_index": 0,
+        "true_class": 3,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.46,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.19076764583587646,
+      "f1": 1.0,
+      "mean": 0.6948120594024658,
+      "std": 0.37475019693374634
+    },
+    {
+      "idx": 4,
+      "name": "cifar10_resnet20_004",
+      "metadata": {
+        "test_index": 22,
+        "true_class": 4,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.41,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.0013803612673655152,
+      "f1": 0.9005760550498962,
+      "mean": 0.006646446883678436,
+      "std": 0.05879071727395058
+    },
+    {
+      "idx": 5,
+      "name": "cifar10_resnet20_005",
+      "metadata": {
+        "test_index": 12,
+        "true_class": 5,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.45,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.2280961126089096,
+      "f1": 0.9967573881149292,
+      "mean": 0.2156982570886612,
+      "std": 0.3209959864616394
+    },
+    {
+      "idx": 6,
+      "name": "cifar10_resnet20_006",
+      "metadata": {
+        "test_index": 4,
+        "true_class": 6,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.44,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.17557184398174286,
+      "f1": 0.9999980926513672,
+      "mean": 0.5869293808937073,
+      "std": 0.40851113200187683
+    },
+    {
+      "idx": 7,
+      "name": "cifar10_resnet20_007",
+      "metadata": {
+        "test_index": 13,
+        "true_class": 7,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.46,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.012065064162015915,
+      "f1": 0.9999987483024597,
+      "mean": 0.4142471253871918,
+      "std": 0.4119168817996979
+    },
+    {
+      "idx": 8,
+      "name": "cifar10_resnet20_008",
+      "metadata": {
+        "test_index": 1,
+        "true_class": 8,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.42,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.0791364312171936,
+      "f1": 0.999998152256012,
+      "mean": 0.44980406761169434,
+      "std": 0.40762996673583984
+    },
+    {
+      "idx": 9,
+      "name": "cifar10_resnet20_009",
+      "metadata": {
+        "test_index": 11,
+        "true_class": 9,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.41,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.002154713496565819,
+      "f1": 0.9999999403953552,
+      "mean": 0.8560732007026672,
+      "std": 0.27125900983810425
+    },
+    {
+      "idx": 10,
+      "name": "cifar10_resnet20_010",
+      "metadata": {
+        "test_index": 10,
+        "true_class": 0,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.42,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.3004128634929657,
+      "f1": 0.9999878406524658,
+      "mean": 0.8282586336135864,
+      "std": 0.2986004948616028
+    },
+    {
+      "idx": 11,
+      "name": "cifar10_resnet20_011",
+      "metadata": {
+        "test_index": 9,
+        "true_class": 1,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.45,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.006357841659337282,
+      "f1": 0.9992252588272095,
+      "mean": 0.08499348163604736,
+      "std": 0.1971065104007721
+    },
+    {
+      "idx": 12,
+      "name": "cifar10_resnet20_012",
+      "metadata": {
+        "test_index": 35,
+        "true_class": 2,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.43,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.0040571074932813644,
+      "f1": 0.900155246257782,
+      "mean": 0.09506510198116302,
+      "std": 0.22360461950302124
+    },
+    {
+      "idx": 13,
+      "name": "cifar10_resnet20_013",
+      "metadata": {
+        "test_index": 8,
+        "true_class": 3,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.4,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.19076764583587646,
+      "f1": 0.9998543858528137,
+      "mean": 0.7739115953445435,
+      "std": 0.31600716710090637
+    },
+    {
+      "idx": 14,
+      "name": "cifar10_resnet20_014",
+      "metadata": {
+        "test_index": 26,
+        "true_class": 4,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.44,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.0013803612673655152,
+      "f1": 0.9999351501464844,
+      "mean": 0.12164024263620377,
+      "std": 0.2497076690196991
+    },
+    {
+      "idx": 15,
+      "name": "cifar10_resnet20_015",
+      "metadata": {
+        "test_index": 16,
+        "true_class": 5,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.77,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.2280961126089096,
+      "f1": 0.9998964071273804,
+      "mean": 0.10159808397293091,
+      "std": 0.24799208343029022
+    },
+    {
+      "idx": 16,
+      "name": "cifar10_resnet20_016",
+      "metadata": {
+        "test_index": 5,
+        "true_class": 6,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 5.17,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.17557184398174286,
+      "f1": 0.9999996423721313,
+      "mean": 0.042865194380283356,
+      "std": 0.14765191078186035
+    },
+    {
+      "idx": 17,
+      "name": "cifar10_resnet20_017",
+      "metadata": {
+        "test_index": 17,
+        "true_class": 7,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.7,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.012065064162015915,
+      "f1": 0.9999891519546509,
+      "mean": 0.38692426681518555,
+      "std": 0.40492329001426697
+    },
+    {
+      "idx": 18,
+      "name": "cifar10_resnet20_018",
+      "metadata": {
+        "test_index": 2,
+        "true_class": 8,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.7,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.0791364312171936,
+      "f1": 0.9794754385948181,
+      "mean": 0.28475475311279297,
+      "std": 0.3384057879447937
+    },
+    {
+      "idx": 19,
+      "name": "cifar10_resnet20_019",
+      "metadata": {
+        "test_index": 14,
+        "true_class": 9,
+        "masking": "dataset_mean"
+      },
+      "elapsed_s": 4.67,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.002154713496565819,
+      "f1": 0.999979555606842,
+      "mean": 0.5735104084014893,
+      "std": 0.41321101784706116
+    }
+  ]
+}

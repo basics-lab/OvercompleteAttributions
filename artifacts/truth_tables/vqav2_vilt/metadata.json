@@ -1,0 +1,488 @@
+{
+  "task": "vqav2_vilt",
+  "display_name": "VQA v2 (ViLT)",
+  "modality": "Multimodal",
+  "model_name": "ViLT",
+  "elements_desc": "12 patches + 4 Q segs",
+  "primary_output": "prob",
+  "bit_order": "lsb_first",
+  "seed": 42,
+  "n_instances": 20,
+  "instances": [
+    {
+      "idx": 0,
+      "name": "vqav2_vilt_000",
+      "metadata": {
+        "question": "Where is he looking?",
+        "model_answer": "down",
+        "answer_idx": 267,
+        "segments": [
+          "Where",
+          "is",
+          "he",
+          "looking?"
+        ]
+      },
+      "f0": 0.0001596616202732548,
+      "f1": 0.6027975082397461,
+      "mean": 0.08861440420150757,
+      "std": 0.13989730179309845
+    },
+    {
+      "idx": 1,
+      "name": "vqav2_vilt_001",
+      "metadata": {
+        "question": "What website copyrighted the picture?",
+        "model_answer": "unknown",
+        "answer_idx": 545,
+        "segments": [
+          "What",
+          "website",
+          "copyrighted",
+          "the picture?"
+        ]
+      },
+      "elapsed_s": 527.7,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.0031675072386860847,
+      "f1": 0.19165834784507751,
+      "mean": 0.09573830664157867,
+      "std": 0.09297242015600204
+    },
+    {
+      "idx": 2,
+      "name": "vqav2_vilt_002",
+      "metadata": {
+        "question": "What is the man doing in the street?",
+        "model_answer": "walking",
+        "answer_idx": 157,
+        "segments": [
+          "What is",
+          "the man",
+          "doing in",
+          "the street?"
+        ]
+      },
+      "elapsed_s": 482.76,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 5.4707616072846577e-05,
+      "f1": 0.8888618350028992,
+      "mean": 0.3708987832069397,
+      "std": 0.3999817669391632
+    },
+    {
+      "idx": 3,
+      "name": "vqav2_vilt_003",
+      "metadata": {
+        "question": "Why is there a gap between the roof and wall?",
+        "model_answer": "yes",
+        "answer_idx": 3,
+        "segments": [
+          "Why is",
+          "there a gap",
+          "between the",
+          "roof and wall?"
+        ]
+      },
+      "elapsed_s": 492.76,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.2083684206008911,
+      "f1": 0.316278874874115,
+      "mean": 0.31829604506492615,
+      "std": 0.2811148166656494
+    },
+    {
+      "idx": 4,
+      "name": "vqav2_vilt_004",
+      "metadata": {
+        "question": "What color is the grass in this picture?",
+        "model_answer": "gray",
+        "answer_idx": 16,
+        "segments": [
+          "What color",
+          "is the",
+          "grass in",
+          "this picture?"
+        ]
+      },
+      "elapsed_s": 483.07,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.0012894608080387115,
+      "f1": 0.8959535360336304,
+      "mean": 0.13671265542507172,
+      "std": 0.211994469165802
+    },
+    {
+      "idx": 5,
+      "name": "vqav2_vilt_005",
+      "metadata": {
+        "question": "Is that a folding chair?",
+        "model_answer": "no",
+        "answer_idx": 9,
+        "segments": [
+          "Is",
+          "that",
+          "a",
+          "folding chair?"
+        ]
+      },
+      "elapsed_s": 467.37,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.06036536395549774,
+      "f1": 0.9995831251144409,
+      "mean": 0.5359473824501038,
+      "std": 0.4060545563697815
+    },
+    {
+      "idx": 6,
+      "name": "vqav2_vilt_006",
+      "metadata": {
+        "question": "Will this kid leave the powdered sugar on his face?",
+        "model_answer": "yes",
+        "answer_idx": 3,
+        "segments": [
+          "Will this",
+          "kid leave the",
+          "powdered sugar",
+          "on his face?"
+        ]
+      },
+      "elapsed_s": 498.78,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.16850371658802032,
+      "f1": 0.5058385729789734,
+      "mean": 0.46815359592437744,
+      "std": 0.289337158203125
+    },
+    {
+      "idx": 7,
+      "name": "vqav2_vilt_007",
+      "metadata": {
+        "question": "Is the man's tie purple?",
+        "model_answer": "no",
+        "answer_idx": 9,
+        "segments": [
+          "Is",
+          "the",
+          "man's",
+          "tie purple?"
+        ]
+      },
+      "elapsed_s": 479.18,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.037162262946367264,
+      "f1": 0.997652530670166,
+      "mean": 0.43489930033683777,
+      "std": 0.3583134114742279
+    },
+    {
+      "idx": 8,
+      "name": "vqav2_vilt_008",
+      "metadata": {
+        "question": "Is this photo color?",
+        "model_answer": "no",
+        "answer_idx": 9,
+        "segments": [
+          "Is",
+          "this",
+          "photo",
+          "color?"
+        ]
+      },
+      "elapsed_s": 465.16,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.0650205984711647,
+      "f1": 0.999819815158844,
+      "mean": 0.649476170539856,
+      "std": 0.39251992106437683
+    },
+    {
+      "idx": 9,
+      "name": "vqav2_vilt_009",
+      "metadata": {
+        "question": "What does the sentence on the top say?",
+        "model_answer": "emergency",
+        "answer_idx": 2475,
+        "segments": [
+          "What does",
+          "the sentence",
+          "on the",
+          "top say?"
+        ]
+      },
+      "elapsed_s": 484.44,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 8.385606633964926e-06,
+      "f1": 0.05109468474984169,
+      "mean": 0.004045623354613781,
+      "std": 0.008225100114941597
+    },
+    {
+      "idx": 10,
+      "name": "vqav2_vilt_010",
+      "metadata": {
+        "question": "What color are the gym shoes?",
+        "model_answer": "white",
+        "answer_idx": 4,
+        "segments": [
+          "What",
+          "color are",
+          "the",
+          "gym shoes?"
+        ]
+      },
+      "elapsed_s": 473.98,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.0025776023976504803,
+      "f1": 0.2994590103626251,
+      "mean": 0.1271156370639801,
+      "std": 0.18859753012657166
+    },
+    {
+      "idx": 11,
+      "name": "vqav2_vilt_011",
+      "metadata": {
+        "question": "Are there players in the dugout?",
+        "model_answer": "yes",
+        "answer_idx": 3,
+        "segments": [
+          "Are",
+          "there players",
+          "in",
+          "the dugout?"
+        ]
+      },
+      "elapsed_s": 479.01,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.013818887062370777,
+      "f1": 0.999646782875061,
+      "mean": 0.5924230813980103,
+      "std": 0.3368476927280426
+    },
+    {
+      "idx": 12,
+      "name": "vqav2_vilt_012",
+      "metadata": {
+        "question": "What color is the Salisbury Rd. sign?",
+        "model_answer": "blue",
+        "answer_idx": 13,
+        "segments": [
+          "What",
+          "color is",
+          "the Salisbury",
+          "Rd. sign?"
+        ]
+      },
+      "elapsed_s": 483.41,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.021423764526844025,
+      "f1": 0.4053278863430023,
+      "mean": 0.23311427235603333,
+      "std": 0.26769039034843445
+    },
+    {
+      "idx": 13,
+      "name": "vqav2_vilt_013",
+      "metadata": {
+        "question": "What color is the sign?",
+        "model_answer": "red",
+        "answer_idx": 6,
+        "segments": [
+          "What",
+          "color",
+          "is",
+          "the sign?"
+        ]
+      },
+      "elapsed_s": 464.57,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.0007437805761583149,
+      "f1": 0.6487259864807129,
+      "mean": 0.09231443703174591,
+      "std": 0.21380949020385742
+    },
+    {
+      "idx": 14,
+      "name": "vqav2_vilt_014",
+      "metadata": {
+        "question": "What color is the woman's shirt on the left?",
+        "model_answer": "black",
+        "answer_idx": 30,
+        "segments": [
+          "What color",
+          "is the",
+          "woman's shirt",
+          "on the left?"
+        ]
+      },
+      "elapsed_s": 495.19,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.0005274056456983089,
+      "f1": 0.2756841480731964,
+      "mean": 0.09199544787406921,
+      "std": 0.19210505485534668
+    },
+    {
+      "idx": 15,
+      "name": "vqav2_vilt_015",
+      "metadata": {
+        "question": "How many skyscrapers are there?",
+        "model_answer": "0",
+        "answer_idx": 82,
+        "segments": [
+          "How",
+          "many",
+          "skyscrapers",
+          "are there?"
+        ]
+      },
+      "elapsed_s": 475.5,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.0004657166136894375,
+      "f1": 0.8798240423202515,
+      "mean": 0.066818967461586,
+      "std": 0.15294715762138367
+    },
+    {
+      "idx": 16,
+      "name": "vqav2_vilt_016",
+      "metadata": {
+        "question": "Is it still snowing in the picture?",
+        "model_answer": "no",
+        "answer_idx": 9,
+        "segments": [
+          "Is",
+          "it still",
+          "snowing in",
+          "the picture?"
+        ]
+      },
+      "elapsed_s": 484.27,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.09579332917928696,
+      "f1": 0.5030720233917236,
+      "mean": 0.3788551092147827,
+      "std": 0.31925415992736816
+    },
+    {
+      "idx": 17,
+      "name": "vqav2_vilt_017",
+      "metadata": {
+        "question": "Is this an adult party?",
+        "model_answer": "no",
+        "answer_idx": 9,
+        "segments": [
+          "Is",
+          "this",
+          "an",
+          "adult party?"
+        ]
+      },
+      "elapsed_s": 466.91,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.030648667365312576,
+      "f1": 0.9990970492362976,
+      "mean": 0.6773973703384399,
+      "std": 0.3664585053920746
+    },
+    {
+      "idx": 18,
+      "name": "vqav2_vilt_018",
+      "metadata": {
+        "question": "What is this vehicle?",
+        "model_answer": "train",
+        "answer_idx": 521,
+        "segments": [
+          "What",
+          "is",
+          "this",
+          "vehicle?"
+        ]
+      },
+      "elapsed_s": 464.11,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 0.00813384260982275,
+      "f1": 0.9991165399551392,
+      "mean": 0.47704407572746277,
+      "std": 0.38850507140159607
+    },
+    {
+      "idx": 19,
+      "name": "vqav2_vilt_019",
+      "metadata": {
+        "question": "What type of cat is this?",
+        "model_answer": "tabby",
+        "answer_idx": 808,
+        "segments": [
+          "What",
+          "type of",
+          "cat",
+          "is this?"
+        ]
+      },
+      "elapsed_s": 475.14,
+      "outputs": [
+        "prob",
+        "logit"
+      ],
+      "f0": 4.72673200420104e-05,
+      "f1": 0.8429259657859802,
+      "mean": 0.28412318229675293,
+      "std": 0.33736592531204224
+    }
+  ]
+}
