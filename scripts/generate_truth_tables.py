@@ -1,8 +1,8 @@
 """Generate and cache exact 2^16 truth tables (both prob and logit) for all 8 tasks.
 
 Usage:
-    .venv/bin/python scripts/generate_truth_tables.py --tasks all --n-instances 20
-    .venv/bin/python scripts/generate_truth_tables.py --tasks breast_cancer_tabpfn --n-instances 1
+    python scripts/generate_truth_tables.py --tasks all --n-instances 20
+    python scripts/generate_truth_tables.py --tasks breast_cancer_tabpfn --n-instances 1
 """
 
 from __future__ import annotations

@@ -1,8 +1,8 @@
 """Run exact exhaustive OMP (n=16, d=5, k_max=100) across cached truth tables.
 
 Usage:
-    .venv/bin/python scripts/run_omp.py --output-mode prob
-    .venv/bin/python scripts/run_omp.py --output-mode logit
+    python scripts/run_omp.py --output-mode logit
+    python scripts/run_omp.py --output-mode prob
 """
 
 from __future__ import annotations
